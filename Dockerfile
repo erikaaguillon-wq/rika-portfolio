@@ -1,7 +1,7 @@
 FROM node:22-bookworm-slim AS node
 FROM composer:2 AS composer
 
-FROM php:8.3-apache-bookworm
+FROM php:8.4-apache-bookworm
 
 COPY --from=node /usr/local/ /usr/local/
 COPY --from=composer /usr/bin/composer /usr/local/bin/composer
